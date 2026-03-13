@@ -1,0 +1,10 @@
+^C:\USERS\CJ\DOWNLOADS\AR4 HMI INTERFACE 6.5 SOURCE\ARROBOTS\BUILD\CMAKEFILES\7E7C4C5DB6A759990D0EF6B01635BA03\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/CJ/Downloads/AR4 HMI Interface 6.5 source/ARrobots/src" "-BC:/Users/CJ/Downloads/AR4 HMI Interface 6.5 source/ARrobots/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/CJ/Downloads/AR4 HMI Interface 6.5 source/ARrobots/build/robot_kinematics.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

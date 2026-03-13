@@ -1,0 +1,4 @@
+Register R1 = 0
+Register R1 = R1 + 1
+Call SubTask.ar4
+If R1 < 3 Jump 1

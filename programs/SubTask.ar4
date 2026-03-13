@@ -1,0 +1,5 @@
+Wait 1.0
+SetOut 1 ON
+Wait 1.0
+SetOut 1 OFF
+Return
